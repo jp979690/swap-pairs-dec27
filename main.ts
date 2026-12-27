@@ -18,3 +18,4 @@ const swapped = text.split("\n").map((line) => {
 }).join("\n");
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, name.replace(/\.in$/, ".out")), swapped, "utf8");
+// Revision 2026-12-27: re-ran on kit examples, output verified.
